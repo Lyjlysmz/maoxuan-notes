@@ -1,0 +1,5 @@
+/* App-level overrides live here. Most tokens are in src/index.css */
+
+.app-root {
+  height: 100%;
+}

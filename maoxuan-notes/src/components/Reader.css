@@ -1,0 +1,150 @@
+.mxReader {
+  height: 100%;
+  overflow: auto;
+  padding: var(--space-xl);
+  background: var(--c-paper-bg);
+}
+
+.mxReaderTop {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  padding-bottom: var(--space-md);
+  margin-bottom: var(--space-lg);
+  background: linear-gradient(180deg, var(--c-paper-bg), rgba(244, 241, 234, 0.84));
+  backdrop-filter: blur(6px);
+}
+
+.mxReaderSelect {
+  width: 100%;
+  text-align: left;
+  border: 1px solid var(--c-steel-light);
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 12px;
+  padding: 10px 12px;
+  cursor: pointer;
+}
+
+.mxReaderSelect:focus-visible {
+  outline: 2px solid var(--c-rev-red);
+  outline-offset: 2px;
+}
+
+.mxReaderSelectTitle {
+  display: block;
+  font-family: var(--font-mono);
+  color: var(--c-ink);
+  font-weight: 700;
+}
+
+.mxReaderSelectSub {
+  display: block;
+  margin-top: 2px;
+  color: var(--c-ink-subtle);
+  font-size: 0.9rem;
+}
+
+.mxReaderMenu {
+  margin-top: 10px;
+  border: 1px solid var(--c-steel-light);
+  border-radius: 12px;
+  background: #fff;
+  overflow: hidden;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.12);
+}
+
+.mxReaderMenuEmpty {
+  padding: 12px;
+  color: var(--c-ink-subtle);
+}
+
+.mxReaderMenuItem {
+  width: 100%;
+  text-align: left;
+  padding: 10px 12px;
+  border: 0;
+  border-top: 1px solid var(--c-steel-light);
+  background: transparent;
+  cursor: pointer;
+}
+
+.mxReaderMenuItem:hover {
+  background: rgba(215, 38, 56, 0.06);
+}
+
+.mxReaderMenuItem:focus-visible {
+  outline: 2px solid var(--c-rev-red);
+  outline-offset: -2px;
+}
+
+.mxReaderMenuItemTitle {
+  font-weight: 700;
+}
+
+.mxReaderMenuItemMeta {
+  margin-top: 2px;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--c-ink-subtle);
+}
+
+.mxReaderMenuItemActive {
+  background: rgba(215, 38, 56, 0.05);
+}
+
+.mxReaderBody {
+  max-width: 70ch;
+  margin: 0 auto;
+}
+
+.mxReaderTitle {
+  font-family: var(--font-serif);
+  font-size: 2.1rem;
+  margin: 0 0 var(--space-md);
+  line-height: 1.15;
+}
+
+.mxReaderMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: var(--space-lg);
+}
+
+.mxMetaChip {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  border: 1px solid var(--c-steel-light);
+  background: rgba(255, 255, 255, 0.55);
+  padding: 4px 8px;
+  border-radius: 999px;
+}
+
+.mxReaderText {
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  line-height: 1.9;
+  color: var(--c-ink);
+}
+
+.mxPara {
+  position: relative;
+  margin: 0 0 var(--space-lg);
+}
+
+.mxParaGutter {
+  display: inline-block;
+  min-width: 42px;
+  margin-right: 10px;
+  font-family: var(--font-mono);
+  color: var(--c-ink-subtle);
+}
+
+.mxReaderFoot {
+  margin-top: var(--space-xl);
+  padding-top: var(--space-md);
+  border-top: 1px solid var(--c-steel-light);
+  color: var(--c-ink-subtle);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+}

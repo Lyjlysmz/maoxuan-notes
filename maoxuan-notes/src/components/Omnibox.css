@@ -1,0 +1,34 @@
+.omnibox-container {
+  width: 100%;
+  max-width: 600px;
+  position: relative;
+  margin: 0 auto;
+}
+
+.omnibox-input {
+  width: 100%;
+  padding: var(--space-sm) var(--space-md);
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  background: var(--c-paper-surface);
+  border: 1px solid var(--c-steel-light);
+  border-radius: 4px;
+  color: var(--c-ink);
+  transition: all 0.2s var(--ease-out);
+}
+
+.omnibox-input:focus {
+  outline: none;
+  border-color: var(--c-rev-red);
+  box-shadow: 0 0 0 2px var(--c-rev-red-faint);
+  background: white;
+}
+
+.omnibox-icon {
+  position: absolute;
+  right: var(--space-sm);
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--c-steel);
+  pointer-events: none;
+}

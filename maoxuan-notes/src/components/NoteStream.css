@@ -1,0 +1,149 @@
+.mxNotes {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: rgba(255, 255, 255, 0.4);
+}
+
+.mxNotesTop {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 14px;
+  border-bottom: 1px solid var(--c-steel-light);
+  background: rgba(255, 255, 255, 0.55);
+}
+
+.mxNotesTitle {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.mxNotesSub {
+  margin-top: 4px;
+  color: var(--c-ink-subtle);
+  font-size: 0.85rem;
+}
+
+.mxNotesTopRight {
+  display: flex;
+  gap: 10px;
+}
+
+.mxBtn {
+  border: 1px solid var(--c-steel-light);
+  background: rgba(255, 255, 255, 0.7);
+  padding: 8px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.mxBtn:focus-visible {
+  outline: 2px solid var(--c-rev-red);
+  outline-offset: 2px;
+}
+
+.mxBtnPrimary {
+  border-color: rgba(215, 38, 56, 0.35);
+  background: rgba(215, 38, 56, 0.10);
+}
+
+.mxNotesMain {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 1.2fr 2fr;
+}
+
+.mxNotesList {
+  border-right: 1px solid var(--c-steel-light);
+  overflow: auto;
+  background: rgba(250, 250, 250, 0.65);
+}
+
+.mxNoteRow {
+  width: 100%;
+  text-align: left;
+  border: 0;
+  background: transparent;
+  border-bottom: 1px solid var(--c-steel-light);
+  padding: 10px 12px;
+  cursor: pointer;
+}
+
+.mxNoteRow:hover {
+  background: rgba(215, 38, 56, 0.05);
+}
+
+.mxNoteRowActive {
+  background: rgba(215, 38, 56, 0.08);
+}
+
+.mxNoteRow:focus-visible {
+  outline: 2px solid var(--c-rev-red);
+  outline-offset: -2px;
+}
+
+.mxNoteRowTitle {
+  font-weight: 700;
+}
+
+.mxNoteRowMeta {
+  margin-top: 3px;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--c-ink-subtle);
+}
+
+.mxEmpty {
+  padding: 14px;
+  color: var(--c-ink-subtle);
+}
+
+.mxEditor {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.mxEditorTitle {
+  border: 0;
+  border-bottom: 1px solid var(--c-steel-light);
+  background: rgba(255, 255, 255, 0.8);
+  padding: 12px 12px;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.mxEditorTitle:focus-visible {
+  outline: 2px solid var(--c-rev-red);
+  outline-offset: -2px;
+}
+
+.mxEditorBody {
+  flex: 1;
+  min-height: 0;
+  border: 0;
+  background: rgba(255, 255, 255, 0.72);
+  padding: 12px 12px;
+  resize: none;
+  font-family: var(--font-sans);
+  line-height: 1.6;
+}
+
+.mxEditorBody:focus-visible {
+  outline: 2px solid var(--c-rev-red);
+  outline-offset: -2px;
+}
+
+@media (max-width: 768px) {
+  .mxNotesMain {
+    grid-template-columns: 1fr;
+  }
+  .mxNotesList {
+    display: none;
+  }
+}

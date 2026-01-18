@@ -1,0 +1,74 @@
+.mxWorkspace {
+  height: 100%;
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 3fr) minmax(0, 2fr);
+  overflow: hidden;
+}
+
+.mxPane {
+  height: 100%;
+  overflow: hidden;
+  border-right: 1px solid var(--c-steel-light);
+}
+
+.mxPaneContext {
+  border-right: 0;
+}
+
+.mxMobileTabs {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  .mxWorkspace {
+    grid-template-columns: minmax(0, 6fr) minmax(0, 4fr);
+  }
+  .mxPaneContext {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .mxWorkspace {
+    grid-template-columns: 100%;
+    grid-template-rows: 1fr 54px;
+  }
+
+  .mxPane {
+    display: none;
+    border-right: 0;
+  }
+
+  .mxPane.mxActive {
+    display: block;
+  }
+
+  .mxMobileTabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    border-top: 1px solid var(--c-steel-light);
+    background: rgba(255, 255, 255, 0.55);
+    backdrop-filter: blur(6px);
+  }
+
+  .mxMobileTabs button {
+    border: 0;
+    background: transparent;
+    padding: 12px 10px;
+    font-family: var(--font-mono);
+    color: var(--c-ink-subtle);
+    cursor: pointer;
+  }
+
+  .mxMobileTabs button.mxTabActive {
+    color: var(--c-rev-red);
+    border-top: 2px solid var(--c-rev-red);
+    font-weight: 700;
+  }
+
+  .mxMobileTabs button:focus-visible {
+    outline: 2px solid var(--c-rev-red);
+    outline-offset: -2px;
+  }
+}
